@@ -23,3 +23,4 @@ modular CLI UART data logger and live/CSV plotter in Python
 ## Notes
 - Run "python logger.py -h" or "python plotter.py -h" to see all available flags
 - Built as a reusable test utility after using one-off scripts to test circuit data and realizing I didn't want to give myself an aneurysm tweaking several lines of code every time I test something new
+- A couple CSV files are included in test_data if you'd like to try out the plotter and don't have prior data
